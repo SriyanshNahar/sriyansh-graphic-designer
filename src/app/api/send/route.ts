@@ -1,5 +1,6 @@
 import { EmailTemplate } from "@/components/email-template";
 import { config } from "@/data/config";
+import { saveMessage } from "@/lib/messages-store";
 import { Resend } from "resend";
 import { z } from "zod";
 
@@ -14,47 +15,52 @@ export async function POST(req: Request) {
     const body = await req.json();
     const parsed = Email.safeParse(body);
     if (!parsed.success) {
-      const firstIssue = parsed.error.issues[0]?.message || "Please check your input fields.";
+      const firstIssue =
+        parsed.error.issues[0]?.message || "Please check your input fields.";
       return Response.json({ error: firstIssue }, { status: 400 });
     }
 
+    // 1. Always save message for the /admin inbox
+    const { saved, storageMode } = await saveMessage(parsed.data);
+
+    // 2. Optionally forward via Resend if RESEND_API_KEY is configured
+    let emailed = false;
     const apiKey = process.env.RESEND_API_KEY;
-    if (!apiKey) {
-      return Response.json(
-        {
-          error: `Email service is not configured yet. Please email directly at ${config.email}.`,
-          missingApiKey: true,
-        },
-        { status: 503 }
-      );
+    if (apiKey) {
+      try {
+        const resend = new Resend(apiKey);
+        const { error: resendError } = await resend.emails.send({
+          from: "Portfolio <onboarding@resend.dev>",
+          to: [config.email],
+          replyTo: parsed.data.email,
+          subject: `Portfolio inquiry from ${parsed.data.fullName}`,
+          react: EmailTemplate({
+            fullName: parsed.data.fullName,
+            email: parsed.data.email,
+            message: parsed.data.message,
+          }),
+        });
+        if (!resendError) {
+          emailed = true;
+        } else {
+          console.warn("Resend delivery warning:", resendError.message);
+        }
+      } catch (mailErr) {
+        console.warn("Resend delivery error:", mailErr);
+      }
     }
 
-    const resend = new Resend(apiKey);
-    const { data: resendData, error: resendError } = await resend.emails.send({
-      from: "Portfolio <onboarding@resend.dev>",
-      to: [config.email],
-      replyTo: parsed.data.email,
-      subject: `Portfolio inquiry from ${parsed.data.fullName}`,
-      react: EmailTemplate({
-        fullName: parsed.data.fullName,
-        email: parsed.data.email,
-        message: parsed.data.message,
-      }),
+    return Response.json({
+      success: true,
+      id: saved.id,
+      storageMode,
+      emailed,
     });
-
-    if (resendError) {
-      return Response.json(
-        {
-          error: resendError.message || `Could not send email. Please reach out at ${config.email}.`,
-        },
-        { status: 500 }
-      );
-    }
-
-    return Response.json(resendData);
   } catch (error) {
     const message =
-      error instanceof Error ? error.message : "Failed to send message. Please try again.";
+      error instanceof Error
+        ? error.message
+        : "Failed to save message. Please try again.";
     return Response.json({ error: message }, { status: 500 });
   }
 }
