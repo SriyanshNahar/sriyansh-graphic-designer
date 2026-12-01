@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="500" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="100" y1="100" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" rx="250" fill="url(#bg)"/>
+  <circle cx="250" cy="250" r="210" stroke="url(#accent)" stroke-width="6" stroke-opacity="0.45"/>
+  <circle cx="250" cy="250" r="185" stroke="#3F3F46" stroke-width="2" stroke-dasharray="10 10"/>
+  <text x="250" y="275" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="148" font-weight="800" fill="url(#accent)" letter-spacing="-4">SN</text>
+  <text x="250" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#A1A1AA" letter-spacing="6">DESIGN · WEB</text>
+</svg>

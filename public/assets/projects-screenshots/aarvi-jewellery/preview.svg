@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bgJ" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14110F"/>
+      <stop offset="100%" stop-color="#271F17"/>
+    </linearGradient>
+    <linearGradient id="goldJ" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bgJ)"/>
+  <rect x="70" y="70" width="1060" height="660" rx="24" fill="#191410" stroke="#785A28" stroke-width="2"/>
+  <rect x="70" y="70" width="1060" height="54" rx="24" fill="#261E17"/>
+  <circle cx="112" cy="97" r="8" fill="#EF4444"/><circle cx="140" cy="97" r="8" fill="#F59E0B"/><circle cx="168" cy="97" r="8" fill="#22C55E"/>
+  <rect x="240" y="83" width="490" height="28" rx="14" fill="#191410"/>
+  <text x="485" y="102" text-anchor="middle" font-family="monospace" font-size="14" fill="#D6B98C">https://aarvidiamondsjewellery.netlify.app/</text>
+  <text x="120" y="192" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FBBF24" letter-spacing="5">LUXURY BRAND &amp; PRODUCT SHOWCASE</text>
+  <text x="120" y="258" font-family="Georgia, serif" font-size="56" font-weight="700" fill="#FEF3C7">Aarvi Diamonds Jewellery</text>
+  <text x="120" y="305" font-family="Arial, sans-serif" font-size="22" fill="#D6D3D1">Responsive Jewellery Storefront &amp; Digital Brand Presentation</text>
+  <polygon points="880,380 990,460 880,620 770,460" fill="none" stroke="url(#goldJ)" stroke-width="4"/>
+  <polygon points="880,380 935,460 880,620 825,460" fill="none" stroke="#FDE68A" stroke-width="2" stroke-opacity="0.6"/>
+  <line x1="770" y1="460" x2="990" y2="460" stroke="#FDE68A" stroke-width="2" stroke-opacity="0.7"/>
+  <rect x="120" y="365" width="560" height="270" rx="18" fill="#231B14" stroke="#785A28"/>
+  <text x="155" y="420" font-family="Georgia, serif" font-size="26" fill="#FDE68A">Curated Digital Catalogue</text>
+  <text x="155" y="460" font-family="Arial, sans-serif" font-size="18" fill="#E7E5E4">• High-contrast product visual hierarchy</text>
+  <text x="155" y="495" font-family="Arial, sans-serif" font-size="18" fill="#E7E5E4">• Responsive showcase across desktop &amp; mobile</text>
+  <text x="155" y="530" font-family="Arial, sans-serif" font-size="18" fill="#E7E5E4">• Refined typography &amp; brand storytelling</text>
+  <rect x="155" y="565" width="240" height="40" rx="20" fill="url(#goldJ)"/><text x="275" y="590" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#191410">UI/UX · HTML · CSS · JS</text>
+</svg>

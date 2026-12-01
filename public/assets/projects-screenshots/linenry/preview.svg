@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bgL" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1917"/>
+      <stop offset="100%" stop-color="#0C0A09"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bgL)"/>
+  <circle cx="960" cy="200" r="280" fill="#D6D3D1" fill-opacity="0.06"/>
+  <rect x="70" y="70" width="1060" height="660" rx="24" fill="#171412" stroke="#44403C" stroke-width="2"/>
+  <rect x="70" y="70" width="1060" height="54" rx="24" fill="#292524"/>
+  <circle cx="112" cy="97" r="8" fill="#EF4444"/><circle cx="140" cy="97" r="8" fill="#F59E0B"/><circle cx="168" cy="97" r="8" fill="#22C55E"/>
+  <rect x="240" y="83" width="420" height="28" rx="14" fill="#1C1917"/>
+  <text x="450" y="102" text-anchor="middle" font-family="monospace" font-size="14" fill="#A8A29E">https://linenry.netlify.app/</text>
+  <text x="120" y="190" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#E7E5E4" letter-spacing="5">FASHION E-COMMERCE STOREFRONT</text>
+  <text x="120" y="255" font-family="Georgia, serif" font-size="60" font-weight="700" fill="#FAFAF9">Linenry Clothing</text>
+  <text x="120" y="302" font-family="Arial, sans-serif" font-size="22" fill="#A8A29E">Responsive Fashion Brand Storefront &amp; Multi-Marketplace Catalog</text>
+  <rect x="120" y="350" width="460" height="295" rx="18" fill="#292524" stroke="#57534E"/>
+  <text x="155" y="400" font-family="Georgia, serif" font-size="28" fill="#F5F5F4">Pure Linen Collection</text>
+  <text x="155" y="438" font-family="Arial, sans-serif" font-size="17" fill="#D6D3D1">Landing Page · Product Showcase · Responsive Grid</text>
+  <rect x="155" y="470" width="120" height="140" rx="12" fill="#44403C"/>
+  <rect x="292" y="470" width="120" height="140" rx="12" fill="#57534E"/>
+  <rect x="429" y="470" width="120" height="140" rx="12" fill="#78716C"/>
+  <rect x="615" y="350" width="465" height="295" rx="18" fill="#292524" stroke="#57534E"/>
+  <text x="650" y="400" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#FDE68A">Marketplace Product Listings</text>
+  <rect x="650" y="430" width="185" height="58" rx="12" fill="#1C1917" stroke="#F59E0B" stroke-opacity="0.5"/><text x="742" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FBBF24">Amazon</text>
+  <rect x="855" y="430" width="185" height="58" rx="12" fill="#1C1917" stroke="#3B82F6" stroke-opacity="0.5"/><text x="947" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#60A5FA">Flipkart</text>
+  <rect x="650" y="505" width="185" height="58" rx="12" fill="#1C1917" stroke="#EC4899" stroke-opacity="0.5"/><text x="742" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#F472B6">Myntra</text>
+  <rect x="855" y="505" width="185" height="58" rx="12" fill="#1C1917" stroke="#10B981" stroke-opacity="0.5"/><text x="947" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#34D399">Ajio</text>
+  <text x="650" y="605" font-family="monospace" font-size="15" fill="#A8A29E">Built with HTML · CSS · JS · PHP · MySQL</text>
+</svg>

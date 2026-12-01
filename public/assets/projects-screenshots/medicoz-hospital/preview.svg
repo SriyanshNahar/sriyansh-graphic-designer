@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bgM" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071925"/>
+      <stop offset="100%" stop-color="#0F293A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bgM)"/>
+  <rect x="70" y="70" width="1060" height="660" rx="24" fill="#0B202E" stroke="#1E4E68" stroke-width="2"/>
+  <rect x="70" y="70" width="1060" height="54" rx="24" fill="#123042"/>
+  <circle cx="112" cy="97" r="8" fill="#EF4444"/><circle cx="140" cy="97" r="8" fill="#F59E0B"/><circle cx="168" cy="97" r="8" fill="#22C55E"/>
+  <rect x="240" y="83" width="440" height="28" rx="14" fill="#0B202E"/>
+  <text x="460" y="102" text-anchor="middle" font-family="monospace" font-size="14" fill="#7DD3FC">https://medicoz-hospital.netlify.app/</text>
+  <text x="120" y="192" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#38BDF8" letter-spacing="4">HEALTHCARE WEB PLATFORM</text>
+  <text x="120" y="258" font-family="Arial, sans-serif" font-size="56" font-weight="800" fill="#FFFFFF">Medicoz-Hospital</text>
+  <text x="120" y="305" font-family="Arial, sans-serif" font-size="22" fill="#BAE6FD">Craft Silicon Internship · Responsive UI, Form Validation &amp; SQL CRUD</text>
+  <rect x="120" y="365" width="600" height="270" rx="18" fill="#102C3D" stroke="#0284C7"/>
+  <text x="155" y="420" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#38BDF8">Hospital Portal Architecture</text>
+  <text x="155" y="460" font-family="Arial, sans-serif" font-size="18" fill="#E0F2FE">• Dynamic patient &amp; department web pages</text>
+  <text x="155" y="495" font-family="Arial, sans-serif" font-size="18" fill="#E0F2FE">• Database-driven PHP &amp; SQL CRUD operations</text>
+  <text x="155" y="530" font-family="Arial, sans-serif" font-size="18" fill="#E0F2FE">• Interactive appointment forms with validation</text>
+  <rect x="155" y="565" width="280" height="40" rx="20" fill="#0284C7"/><text x="295" y="590" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#FFFFFF">HTML · CSS · JS · PHP · SQL</text>
+  <g transform="translate(830, 385)">
+    <rect x="0" y="0" width="220" height="220" rx="36" fill="#102C3D" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="88" y="46" width="44" height="128" rx="10" fill="#38BDF8"/>
+    <rect x="46" y="88" width="128" height="44" rx="10" fill="#38BDF8"/>
+  </g>
+</svg>
