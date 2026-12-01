@@ -197,6 +197,7 @@ export default function DesignsGallery({ compact = false }: DesignsGalleryProps)
               exit={{ scale: 0.95, opacity: 0 }}
               transition={{ duration: 0.2 }}
               onClick={(e) => e.stopPropagation()}
+              data-lenis-prevent
               className="position-relative w-100 max-w-5xl max-h-[92dvh] bg-zinc-950 border border-zinc-800 rounded-2xl overflow-y-auto overflow-x-hidden shadow-2xl"
             >
               <button

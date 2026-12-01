@@ -1,37 +1,62 @@
 "use client";
 
 import React, { useEffect } from "react";
+import { usePathname } from "next/navigation";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ReactLenis, useLenis } from "@/lib/lenis";
+
+gsap.registerPlugin(ScrollTrigger);
 
 interface LenisProps {
   children: React.ReactNode;
   isInsideModal?: boolean;
 }
 
-function SmoothScroll({ children, isInsideModal = false }: LenisProps) {
-  const lenis = useLenis(({ scroll }) => {
-    // called every scroll
+function LenisSync() {
+  const pathname = usePathname();
+  const lenis = useLenis(() => {
+    ScrollTrigger.update();
   });
 
   useEffect(() => {
-    document.addEventListener("DOMContentLoaded", () => {
-      lenis?.stop();
-      lenis?.start();
-    });
-  }, []);
+    if (!lenis) return;
+    lenis.resize();
+    ScrollTrigger.refresh();
+  }, [pathname, lenis]);
+
+  return null;
+}
+
+function SmoothScroll({ children, isInsideModal = false }: LenisProps) {
+  if (isInsideModal) {
+    return (
+      <div data-lenis-prevent className="w-full h-full">
+        {children}
+      </div>
+    );
+  }
 
   return (
     <ReactLenis
       root
       options={{
-        duration: 2,
+        lerp: 0.085,
+        duration: 1.2,
+        smoothWheel: true,
+        wheelMultiplier: 1,
+        touchMultiplier: 1.4,
+        autoResize: true,
         prevent: (node) => {
-          if (isInsideModal) return true;
-          const modalOpen = node.classList.contains("modall");
-          return modalOpen;
+          return Boolean(
+            node.closest(".modall") ||
+              node.closest("[role='dialog']") ||
+              node.closest("[data-lenis-prevent]")
+          );
         },
       }}
     >
+      <LenisSync />
       {children}
     </ReactLenis>
   );
