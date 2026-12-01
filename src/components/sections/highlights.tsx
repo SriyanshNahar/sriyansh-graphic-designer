@@ -107,13 +107,13 @@ const HighlightsSection = () => {
               viewport={{ once: true, margin: "-40px" }}
               transition={{ duration: 0.4, delay: 0.25 }}
             >
-              <Card className="bg-card/85 backdrop-blur-md border-border hover:border-pink-500/40 transition-colors shadow-sm">
-                <CardContent className="p-4 p-sm-5 d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-4">
-                  <div className="d-flex align-items-center gap-3 gap-sm-4">
+              <Card className="bg-card/85 backdrop-blur-md border-border hover:border-pink-500/40 transition-colors shadow-sm overflow-hidden">
+                <CardContent className="p-4 p-sm-5 d-flex flex-column flex-md-row align-items-stretch align-items-md-center justify-content-between gap-4">
+                  <div className="d-flex align-items-center gap-3 gap-sm-4 min-w-0 flex-grow-1">
                     <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-amber-500 via-pink-500 to-purple-600 d-flex align-items-center justify-content-center text-white shrink-0 shadow-md">
                       <SiInstagram size={24} />
                     </div>
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-xs font-mono uppercase tracking-wider text-muted-foreground mb-1">
                         1,000+ Designs, Posts &amp; Reels Showcase
                       </p>
@@ -131,9 +131,9 @@ const HighlightsSection = () => {
                     href={config.social.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-100 w-md-auto shrink-0"
+                    className="w-full md:w-auto shrink-0"
                   >
-                    <Button className="w-100 gap-2 bg-gradient-to-r from-pink-500 to-purple-600 text-white hover:opacity-90 border-0">
+                    <Button className="w-full md:w-auto px-4 gap-2 bg-gradient-to-r from-pink-500 to-purple-600 text-white hover:opacity-90 border-0 whitespace-nowrap">
                       <SiInstagram size={16} />
                       <span>Visit {config.instagramHandle}</span>
                       <ArrowUpRight className="w-4 h-4" />
