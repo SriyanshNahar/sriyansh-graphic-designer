@@ -30,6 +30,7 @@ const config = {
   location: "Ahmedabad, Gujarat / Bhilwara, Rajasthan",
   site: "https://sriyansh-web-developer.netlify.app",
   resumeUrl: "/assets/Sriyansh-Nahar-Resume.pdf",
+  portfolioPdfUrl: "/assets/Sriyansh-Nahar-Portfolio.pdf",
 
   // for github stars button
   githubUsername: "SriyanshNahar",

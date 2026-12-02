@@ -80,18 +80,35 @@ const HeroSection = () => {
                 </div>
 
                 <div className="mt-4 d-flex flex-column gap-3 w-fit">
-                  <Link
-                    href={config.resumeUrl}
-                    target="_blank"
-                    className="w-100"
-                  >
-                    <BoxReveal delay={2} width="100%">
-                      <Button className="d-flex align-items-center justify-content-center gap-2 w-100 px-4 py-2">
-                        <File size={20} />
-                        <span>Resume</span>
-                      </Button>
-                    </BoxReveal>
-                  </Link>
+                  <div className="d-flex flex-wrap gap-2 w-100">
+                    <Link
+                      href={config.resumeUrl}
+                      target="_blank"
+                      className="flex-grow-1"
+                    >
+                      <BoxReveal delay={2} width="100%">
+                        <Button className="d-flex align-items-center justify-content-center gap-2 w-100 px-4 py-2">
+                          <File size={18} />
+                          <span>Resume</span>
+                        </Button>
+                      </BoxReveal>
+                    </Link>
+                    <Link
+                      href={config.portfolioPdfUrl}
+                      target="_blank"
+                      className="flex-grow-1"
+                    >
+                      <BoxReveal delay={2.1} width="100%">
+                        <Button
+                          variant="secondary"
+                          className="d-flex align-items-center justify-content-center gap-2 w-100 px-4 py-2"
+                        >
+                          <File size={18} />
+                          <span>Portfolio PDF</span>
+                        </Button>
+                      </BoxReveal>
+                    </Link>
+                  </div>
                   <div className="d-flex flex-wrap justify-content-center justify-content-md-start align-items-center gap-2">
                     <Tooltip delayDuration={300}>
                       <TooltipTrigger asChild>
