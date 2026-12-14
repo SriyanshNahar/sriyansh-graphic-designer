@@ -144,7 +144,8 @@ export default function DesignsGallery({ compact = false }: DesignsGalleryProps)
                     src={design.image}
                     alt={design.title}
                     fill
-                    sizes="(max-width: 576px) 100vw, (max-width: 992px) 50vw, (max-width: 1200px) 33vw, 25vw"
+                    quality={95}
+                    sizes="(max-width: 576px) 100vw, (max-width: 992px) 50vw, 40vw"
                     className={cn(
                       "transition-transform duration-500 group-hover:scale-105",
                       isContain ? "object-contain p-3 pb-24" : "object-cover"
@@ -220,8 +221,10 @@ export default function DesignsGallery({ compact = false }: DesignsGalleryProps)
                   <Image
                     src={selectedDesign.image}
                     alt={selectedDesign.title}
-                    width={1200}
-                    height={1500}
+                    width={1750}
+                    height={2250}
+                    quality={100}
+                    unoptimized
                     className="w-100 h-auto max-h-[52dvh] md:max-h-[82dvh] object-contain"
                   />
 

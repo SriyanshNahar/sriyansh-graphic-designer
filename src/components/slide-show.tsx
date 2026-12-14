@@ -43,8 +43,10 @@ const SlideShow = ({ images }: { images: string[] }) => {
                 <Image
                   src={image}
                   alt="screenshot"
-                  width={1000}
+                  width={1400}
                   height={1000}
+                  quality={100}
+                  unoptimized={image.endsWith(".svg")}
                   className="w-full rounded-lg h-auto object-cover max-h-[500px]"
                 />
                 <AnimatePresence>

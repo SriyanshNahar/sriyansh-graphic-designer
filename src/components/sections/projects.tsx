@@ -47,8 +47,10 @@ const Modall = ({ project }: { project: Project }) => {
               className="position-absolute w-100 h-100 top-0 start-0 object-cover hover:scale-[1.05] transition-all duration-300"
               src={project.src}
               alt={project.title}
-              width={600}
-              height={400}
+              width={900}
+              height={600}
+              quality={100}
+              unoptimized={project.src.endsWith(".svg")}
             />
             <div className="position-absolute w-100 h-50 bottom-0 start-0 bg-gradient-to-t from-black via-black/85 to-transparent pointer-events-none">
               <div className="d-flex flex-column h-100 align-items-start justify-content-end p-3 p-sm-4">
